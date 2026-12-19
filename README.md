@@ -215,7 +215,8 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 * Know the typical application of each component.
 * Identify the E-field and H-field mode patterns in these devices.
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f174910-67e9-461b-beac-0fd3e4eb01d3" />
-![Uploading image.png…]()
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8e9fbb0a-8c4f-4e27-9cb1-6a4d4ddc5511" />
 
 
 
