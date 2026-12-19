@@ -214,7 +214,12 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 * Study the basic principle of operation of the devices and components.
 * Know the typical application of each component.
 * Identify the E-field and H-field mode patterns in these devices.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f174910-67e9-461b-beac-0fd3e4eb01d3" />
+![Uploading image.png…]()
 
 
-## Conclusion
+
+## Conclusion && Result:
 Microwave components have successfully been studied.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0431fad5-d7aa-481d-a0b0-0c4acab3da01" />
+
